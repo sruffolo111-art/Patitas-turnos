@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6e8e5">
+<meta name="description" content="PATITAS Peluquería Canina. Baño, corte y cuidado para tu compañero de cuatro patas.">
+<title>PATITAS | Peluquería Canina</title>
+<style>
+:root{--rose:#e8aaa8;--rose-dark:#b96f73;--cream:#fffaf6;--ink:#493b38;--muted:#796966;--brown:#78564e;--line:#f0ded8;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
+a{color:inherit}.wrap{width:min(1080px,92%);margin:auto}
+header{padding:18px 0;background:#fffaf6ee;position:sticky;top:0;z-index:5;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:900;letter-spacing:2px;color:var(--brown);font-size:1.35rem}.brand span{color:var(--rose-dark)}nav{display:flex;gap:20px;flex-wrap:wrap}nav a{text-decoration:none;font-size:.92rem;font-weight:650}
+.hero{padding:74px 0 66px;background:radial-gradient(circle at 80% 25%,#f4d7d0 0 12%,transparent 35%),linear-gradient(135deg,#fff5ef,#f7e5e2);text-align:center}
+.paw{font-size:2.4rem}.eyebrow{text-transform:uppercase;letter-spacing:3px;font-size:.76rem;font-weight:800;color:var(--rose-dark)}
+h1{font-family:Georgia,serif;font-size:clamp(2.7rem,8vw,5rem);line-height:1.02;margin:10px 0;color:var(--brown)}
+.hero h2{font-size:1rem;letter-spacing:3px;margin:0 0 18px}.hero p{max-width:610px;margin:0 auto 22px;color:var(--muted);font-size:1.1rem}
+.address{font-weight:700;color:var(--brown);margin-bottom:26px}.btn{display:inline-block;border:0;border-radius:999px;padding:14px 24px;background:#278b61;color:white;font-weight:800;text-decoration:none;cursor:pointer;font-size:1rem;box-shadow:0 8px 20px #278b6125}
+section{padding:58px 0}.section-head{text-align:center;margin-bottom:30px}.section-head h2{font:700 clamp(1.9rem,5vw,2.7rem) Georgia,serif;color:var(--brown);margin:0 0 8px}.section-head p{color:var(--muted);margin:0}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.price-card{background:white;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 8px 28px #74564b0a}.price-card h3{margin:0 0 16px;color:var(--brown);font-size:1.2rem}.price-row{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-top:1px solid var(--line);font-size:.95rem}.price-row strong{white-space:nowrap;color:var(--rose-dark)}.nails{text-align:center;background:#f8ece8;border-radius:16px;padding:14px;margin:20px 0 0;font-weight:750}
+.includes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.include-card{padding:20px;background:#fff;border:1px solid var(--line);border-radius:18px}.include-card h3{color:var(--brown);margin:0 0 8px}.include-card p{margin:0;color:var(--muted);font-size:.94rem}
+.notice{margin-top:20px;padding:18px 20px;background:#fff3df;border:1px solid #f1dfbd;border-radius:16px;color:#69523c}
+.form-shell{max-width:760px;margin:auto;background:white;border:1px solid var(--line);border-radius:24px;padding:clamp(20px,4vw,34px);box-shadow:0 12px 35px #74564b0d}
+form{display:grid;grid-template-columns:1fr 1fr;gap:17px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}label,.legend{font-weight:750;font-size:.94rem}input,select,textarea{width:100%;border:1px solid #dfcfca;border-radius:12px;padding:13px 14px;font:inherit;color:var(--ink);background:#fffdfc}textarea{min-height:105px;resize:vertical}.choices{display:flex;flex-wrap:wrap;gap:9px}.choice{display:flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:999px;padding:8px 12px;font-size:.92rem}.choice input{width:auto;margin:0;accent-color:var(--rose-dark)}.deposit{margin:22px 0;padding:18px;background:#fbf0ed;border-radius:16px}.deposit strong{color:var(--brown)}.alias{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:8px}.copy{border:1px solid var(--rose-dark);background:white;color:var(--rose-dark);padding:7px 12px;border-radius:999px;font-weight:750;cursor:pointer}.submit{width:100%;grid-column:1/-1;margin-top:5px}.small{font-size:.83rem;color:var(--muted);margin:12px 0 0}
+footer{text-align:center;padding:35px 15px;background:#f4e5e1;color:var(--brown)}footer strong{letter-spacing:2px}
+@media(max-width:760px){.price-grid,.includes{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column}nav{gap:13px}form{grid-template-columns:1fr}.field.full,.submit{grid-column:auto}.hero{padding:55px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><div class="brand">🐾 PATITAS<span>.</span></div><nav><a href="#precios">Precios</a><a href="#servicios">Servicios</a><a href="#turnos">Solicitar turno</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap"><div class="paw">🐾</div><div class="eyebrow">Peluquería canina</div><h1>PATITAS</h1><h2>CUIDADO · HIGIENE · BELLEZA</h2><p>Cuidado, higiene y belleza para tu compañero de cuatro patas.</p><div class="address">📍 Ararat 390 · A una cuadra de la Plaza de Los Pinos</div><a class="btn" href="#turnos">Solicitar un turno</a></div></section>
+<section id="precios"><div class="wrap"><div class="section-head"><h2>Nuestros precios</h2><p>Elegí el servicio según el tamaño de tu compañero.</p></div>
+<div class="price-grid">
+<article class="price-card"><h3>🐶 Perro chico</h3><div class="price-row"><span>Solo baño</span><strong>$22.000</strong></div><div class="price-row"><span>Baño y corte higiénico</span><strong>$25.000</strong></div><div class="price-row"><span>Servicio completo</span><strong>$30.000</strong></div></article>
+<article class="price-card"><h3>🐕 Perro mediano</h3><div class="price-row"><span>Solo baño</span><strong>$24.000</strong></div><div class="price-row"><span>Baño y corte higiénico</span><strong>$28.000</strong></div><div class="price-row"><span>Servicio completo</span><strong>$32.000</strong></div></article>
+<article class="price-card"><h3>🐕 Perro grande</h3><div class="price-row"><span>Solo baño</span><strong>$28.000</strong></div><div class="price-row"><span>Baño y corte higiénico</span><strong>$32.000</strong></div><div class="price-row"><span>Servicio completo</span><strong>$36.000</strong></div></article>
+</div><div class="nails">✂️ Corte de uñas por separado: $6.000</div></div></section>
+<section id="servicios" style="background:#fcf2ee"><div class="wrap"><div class="section-head"><h2>¿Qué incluye cada servicio?</h2><p>Trabajamos con cuidado y atención para cada mascota.</p></div><div class="includes">
+<article class="include-card"><h3>🫧 Solo baño</h3><p>Baño, secado y perfumado.</p></article>
+<article class="include-card"><h3>✂️ Baño y corte higiénico</h3><p>Baño, secado, perfumado y recorte alrededor de las partes íntimas.</p></article>
+<article class="include-card"><h3>✨ Servicio completo</h3><p>Baño, secado, perfumado, corte de uñas, despeje de almohadillas, limpieza de oídos, corte higiénico y emparejamiento del manto. En pelo corto, deslanado suave para retirar pelo muerto cuando corresponde.</p></article>
+</div><div class="notice"><strong>Información importante:</strong> Los nudos, pulgas y garrapatas pueden generar adicionales por el tiempo y cuidado que requieren. El deslanado también puede tener un adicional según el estado del manto y el trabajo necesario.</div></div></section>
+<section id="turnos"><div class="wrap"><div class="section-head"><h2>Solicitar turno</h2><p>Completá los datos y enviá tu consulta por WhatsApp.</p></div><div class="form-shell">
+<form id="booking">
+<div class="field"><label for="dog">1. Nombre del perro</label><input id="dog" name="dog" required placeholder="Ej. Toby"></div>
+<div class="field"><label for="size">2. Tamaño</label><select id="size" name="size" required><option value="">Seleccionar</option><option>Chico</option><option>Mediano</option><option>Grande</option></select></div>
+<div class="field full"><span class="legend">3. Servicio que querés</span><div class="choices">
+<label class="choice"><input type="radio" name="service" value="Solo baño" required> Solo baño</label>
+<label class="choice"><input type="radio" name="service" value="Baño y corte higiénico"> Baño y corte higiénico</label>
+<label class="choice"><input type="radio" name="service" value="Servicio completo"> Servicio completo</label>
+<label class="choice"><input type="radio" name="service" value="Corte de uñas"> Corte de uñas</label></div></div>
+<div class="field full"><span class="legend">4. ¿Está acostumbrado al baño y secado?</span><div class="choices"><label class="choice"><input type="radio" name="used" value="Sí" required> Sí</label><label class="choice"><input type="radio" name="used" value="No"> No</label></div></div>
+<div class="field"><span class="legend">5. ¿Tiene pulgas o garrapatas?</span><div class="choices"><label class="choice"><input type="radio" name="fleas" value="Sí" required> Sí</label><label class="choice"><input type="radio" name="fleas" value="No"> No</label></div></div>
+<div class="field"><span class="legend">6. ¿Tiene nudos?</span><div class="choices"><label class="choice"><input type="radio" name="knots" value="Sí" required> Sí</label><label class="choice"><input type="radio" name="knots" value="No"> No</label></div></div>
+<div class="field full"><span class="legend">7. ¿Necesita deslanado o larga mucho pelo?</span><div class="choices"><label class="choice"><input type="radio" name="shedding" value="Sí" required> Sí</label><label class="choice"><input type="radio" name="shedding" value="No"> No</label><label class="choice"><input type="radio" name="shedding" value="No sé"> No sé</label></div></div>
+<div class="field full"><label for="extra">8. Información adicional</label><textarea id="extra" name="extra" placeholder="Contanos algo más que debamos saber (opcional)"></textarea></div>
+<button class="btn submit" type="submit">Enviar solicitud por WhatsApp</button>
+</form>
+<p class="small">Al tocar el botón, se abrirá WhatsApp con los datos completados para que puedas revisar y enviar tu consulta.</p>
+<div class="deposit"><strong>Reserva con seña de $5.000</strong><div>Alias: <strong id="alias">PATITAS21</strong></div><div>Titular: Camila Ayelén Coronel</div><div>La seña se descuenta del importe final.</div><div class="alias"><button class="copy" type="button" id="copyAlias">Copiar alias</button><span id="copyMsg" class="small" aria-live="polite"></span></div></div>
+</div></div></section>
+</main>
+<footer><div class="wrap"><strong>PATITAS 🐾</strong><p>¡Gracias por confiar en nosotros para cuidar a tu compañero!</p><div>Ararat 390 · Los Pinos</div></div></footer>
+<script>
+const form=document.getElementById('booking');
+form.addEventListener('submit',function(e){
+ e.preventDefault();
+ const d=new FormData(form);
+ const val=n=>d.get(n)||'Sin especificar';
+ const msg=[
+ '¡Hola! Quiero solicitar un turno en PATITAS 🐾',
+ '',
+ '🐶 Nombre del perro: '+val('dog'),
+ '📏 Tamaño: '+val('size'),
+ '✂️ Servicio: '+val('service'),
+ '🛁 ¿Acostumbrado al baño y secado?: '+val('used'),
+ '🐜 ¿Tiene pulgas o garrapatas?: '+val('fleas'),
+ '🪮 ¿Tiene nudos?: '+val('knots'),
+ '🐾 ¿Necesita deslanado o larga mucho pelo?: '+val('shedding'),
+ '📝 Información adicional: '+(val('extra').trim()||'Ninguna'),
+ '',
+ 'Vi la información de la seña de $5.000 (alias PATITAS21).',
+ 'Quedo atento/a para coordinar el turno. ¡Gracias!'
+ ].join('\n');
+ window.open('https://wa.me/5491127302532?text='+encodeURIComponent(msg),'_blank','noopener');
+});
+document.getElementById('copyAlias').addEventListener('click',async()=>{
+ try{await navigator.clipboard.writeText('PATITAS21');document.getElementById('copyMsg').textContent='Alias copiado.'}
+ catch(e){document.getElementById('copyMsg').textContent='Copiá manualmente: PATITAS21'}
+});
+</script>
+</body></html>
