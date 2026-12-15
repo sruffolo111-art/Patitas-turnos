@@ -81,13 +81,13 @@ form.addEventListener('submit',function(e){
  '🐾 ¿Necesita deslanado o larga mucho pelo?: '+val('shedding'),
  '📝 Información adicional: '+(val('extra').trim()||'Ninguna'),
  '',
- 'Vi la información de la seña de $5.000 (alias PATITAS21).',
+ 'Vi la información de la seña de $5.000 (alias PATITAS21.).',
  'Quedo atento/a para coordinar el turno. ¡Gracias!'
  ].join('\n');
  window.open('https://wa.me/5491127302532?text='+encodeURIComponent(msg),'_blank','noopener');
 });
 document.getElementById('copyAlias').addEventListener('click',async()=>{
- try{await navigator.clipboard.writeText('PATITAS21');document.getElementById('copyMsg').textContent='Alias copiado.'}
+ try{await navigator.clipboard.writeText('PATITAS21.');document.getElementById('copyMsg').textContent='Alias copiado.'}
  catch(e){document.getElementById('copyMsg').textContent='Copiá manualmente: PATITAS21.'}
 });
 </script>
